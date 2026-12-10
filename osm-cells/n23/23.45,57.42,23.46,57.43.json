@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.45,"west":57.42,"north":23.46,"east":57.43},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9523376707",23.45461,57.42788,"","amenity/place_of_worship"],["way/1033709201",23.45701,57.42891,"","amenity/school"]]}
