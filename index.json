@@ -4,42 +4,42 @@
   "iso": "OM",
   "name": "Oman"
  },
- "at": "2026-12-09T20:41:13Z",
+ "at": "2026-12-22T10:22:56Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 37285,
+ "count": 37293,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 11856,
-   "bytes": 899802,
+   "count": 11855,
+   "bytes": 899719,
    "south": 16.6412,
-   "north": 22.9662
+   "north": 22.9661
   },
   {
    "file": "places/part-0002.json",
    "count": 10663,
-   "bytes": 899770,
-   "south": 22.9668,
+   "bytes": 899775,
+   "south": 22.9661,
    "north": 23.5957
   },
   {
    "file": "places/part-0003.json",
-   "count": 9863,
-   "bytes": 899766,
+   "count": 9861,
+   "bytes": 899772,
    "south": 23.5956,
-   "north": 24.2274
+   "north": 24.2272
   },
   {
    "file": "places/part-0004.json",
-   "count": 4903,
-   "bytes": 374506,
-   "south": 24.2273,
+   "count": 4914,
+   "bytes": 375418,
+   "south": 24.2272,
    "north": 26.9672
   }
  ],
- "bytes": 3073844,
+ "bytes": 3074684,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -50,15 +50,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 3924,
-    "bytes": 369421,
+    "bytes": 369418,
     "south": 16.6628,
     "north": 26.52
    }
   ],
-  "bytes": 369421
+  "bytes": 369418
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:22:56Z",
+  "count": 355,
+  "routes": 5,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-om",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 7079
+ "cells": 7081
 }
